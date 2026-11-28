@@ -1,5 +1,8 @@
 # rustybible-releases
-Official downloads for the RustyBible application. A free, feature-packed desktop Bible study app. Find installers, installation instructions, and release notes here.
+Official downloads for the RustyBible application. 
+
+<img width="256" height="256" alt="rustybible-256" src="https://github.com/user-attachments/assets/1ca46ea7-b3e1-4ff5-be9e-24610faa7a87" />
+
 
 # RustyBible
 
