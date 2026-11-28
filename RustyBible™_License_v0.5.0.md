@@ -8,7 +8,7 @@
 |:--|:--|
 | **Copyright** | © 2026–2027 Adam Anderson · All rights reserved worldwide |
 | **Trademark** | RustyBible™ is a trademark of Adam Anderson |
-| **Website** | [www.RustyBible.net](https://www.RustyBible.net) |
+| **Website** | [https://github.com/mradamanderson/rustybible-releases](https://github.com/mradamanderson/rustybible-releases) |
 | **Contact** | [RustyBible@aanderson.com](mailto:RustyBible@aanderson.com) |
 
 ---
