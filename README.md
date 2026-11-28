@@ -6,7 +6,7 @@ Official downloads for the RustyBible application.
 
 # RustyBible
 
-RustyBible is a free, feature-packed desktop Bible study app. Read and compare Bible translations, create and save notes in CommonMark Markdown files, highlighting, underlining, fast searching, look up passages in multiple Bible versions, commentaries, dictionaries, and lexicons. Your notes and highlights are stored locally on your computer and can be imported and exported.
+RustyBible is a free, feature-packed desktop Bible study app developed in Rust. Read and compare Bible translations, create and save notes in CommonMark Markdown files, highlighting, underlining, fast searching, look up passages in multiple Bible versions, commentaries, dictionaries, and lexicons. Your notes and highlights are stored locally on your computer and can be imported and exported.
 
 ## Downloads
 
