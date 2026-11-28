@@ -31,4 +31,4 @@ Each release lists the operating systems it supports. Open **Assets** on the rel
 
 ## License
 
-RustyBible is free to use and share under the [RustyBible License](LICENSE). You may share unmodified copies at no charge with the license and copyright notices included. Source code is available by request. Bible translations and other third-party resources have their own licenses.
+RustyBible is free to use and share under the RustyBible™_License.md. You may share unmodified copies at no charge with the license and copyright notices included. Source code is available by request. Bible translations and other third-party resources have their own licenses.
