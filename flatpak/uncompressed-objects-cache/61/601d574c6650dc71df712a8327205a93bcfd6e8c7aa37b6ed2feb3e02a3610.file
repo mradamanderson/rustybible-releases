@@ -1,0 +1,71 @@
+# RustyBible third-party notices
+
+RustyBible itself is under the RustyBible License (`LICENSE.txt`). The material
+below belongs to others and keeps its own license; the RustyBible License does
+not change it. The full license texts are in the `fonts-and-themes` and `icons`
+folders next to this file.
+
+## Bibles included with RustyBible
+
+**World English Bible Updated** (66 books), from eBible.org,
+<https://ebible.org/details.php?id=engwebu>. Public domain: "This Public Domain
+text is brought to you by eBible.org." "World English Bible" is a trademark of
+eBible.org that may be used only with faithful copies of the World English Bible
+as published on eBible.org. RustyBible shows the text as published.
+
+**Biblica® Open Thai New Contemporary Version 2007**
+(พระคริสตธรรมคัมภีร์ไทย ฉบับอมตธรรมร่วมสมัยแบบเปิด™), from
+<https://open.bible/bibles/biblica-open-thai-new-contemporary-version-2007>.
+Copyright © 1999, 2001, 2007 Biblica, Inc. Licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License,
+<https://creativecommons.org/licenses/by-sa/4.0/>. The text is included unchanged.
+Biblica® is a trademark of Biblica, Inc.
+
+## Content you download in RustyBible
+
+Bibles, lexicons and other resources you download or add keep their own
+copyright, license and public-domain status, as shown by their publishers. The
+Strong's lexicons downloaded with the KJV with Strong's numbers are:
+
+- **Hebrew and Aramaic:** OSHB Hebrew Lexicon by the Open Scriptures Hebrew
+  Bible Project, <https://github.com/openscriptures/HebrewLexicon>, under the
+  Creative Commons Attribution 4.0 International License,
+  <https://creativecommons.org/licenses/by/4.0/>. Converted to RustyBible's
+  database format; the wording is unchanged.
+- **Greek:** Strong's Greek Dictionary in XML by Ulrik Sandborg-Petersen,
+  <https://github.com/morphgnt/strongs-dictionary-xml>, under the Creative
+  Commons CC0 waiver. Converted to RustyBible's database format; the wording is
+  unchanged.
+
+## Fonts
+
+All fonts are under the SIL Open Font License 1.1, except DejaVu Sans Bold
+(Bitstream Vera, Arev and public-domain notice). Each license text is in
+`fonts-and-themes`:
+
+Atkinson Hyperlegible, Bai Jamjuree, Bitter, Crimson Pro, DejaVu Sans, EB
+Garamond, Fira Sans, Gentium Book Plus, IBM Plex Sans, Inter, Krub, Lexend,
+Libre Baskerville, Literata, Lora, Merriweather, Niramit, Noto Sans, Noto Sans
+Hebrew, Noto Sans Thai, Noto Sans Thai Looped, Noto Serif Thai, Sarabun, Source
+Sans 3, Source Serif 4 and Trirong.
+
+## Icons and themes
+
+- **Phosphor Icons** (MIT License) through **egui-phosphor** (MIT or Apache
+  License 2.0); license texts in `icons`.
+- Some color themes are adapted from Ayu, One, Solarized and Visual Studio Code
+  palettes; their license texts are in `fonts-and-themes`, and
+  `THEME_SOURCES.md` lists each source.
+
+## Start-up picture
+
+The picture behind the start-up screens was made by the author of RustyBible and
+is part of RustyBible.
+
+## Software libraries
+
+RustyBible is built with open-source Rust libraries, each under its own license
+(most under the MIT License or the Apache License 2.0). It includes Mozilla's
+list of trusted root certificates (through the `webpki-roots` library, under the
+Community Data License Agreement – Permissive 2.0) to make secure connections
+for update checks and downloads.

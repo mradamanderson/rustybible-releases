@@ -1,0 +1,72 @@
+# Theme palette sources
+
+These are egui adaptations, not full editor-theme ports. Original background,
+foreground and accent colors supply each palette. Widget fills are blended from
+those colors. Foreground, links and message colors are shifted toward white or
+black only as needed to reach 4.5:1 on normal, hovered and selected surfaces.
+Ayu Light's orange and Solarized's subdued colors consequently change somewhat.
+Swatches show the unadjusted source colors. Light, Dark, Modern Light, Modern
+Dark and Modern Sepia are the app's own palettes.
+
+Sources retrieved October 23, 2026:
+
+- Ayu: https://github.com/ayu-theme/ayu-colors — themes/dark.yaml,
+  themes/mirage.yaml, themes/light.yaml. UI base, editor foreground and common
+  accent tint. MIT license included in licenses/ayu-license.txt.
+- Gruvbox: https://github.com/morhetz/gruvbox — colors/gruvbox.vim.
+  Normal and hard background variants, foreground and blue accents.
+  Copyright morhetz. Project README declares MIT/X11 licensing:
+  https://github.com/morhetz/gruvbox#license
+- One Dark: https://github.com/atom/one-dark-syntax — styles/colors.less.
+- One Light: https://github.com/atom/one-light-syntax — styles/colors.less.
+  Atom projects, MIT; notice included in licenses/one-license.txt.
+- Monokai and Monokai Dimmed: https://github.com/microsoft/vscode —
+  extensions/theme-monokai/themes/monokai-color-theme.json and
+  extensions/theme-monokai-dimmed/themes/dimmed-monokai-color-theme.json.
+  VS Code MIT notice included in licenses/vscode-license.txt.
+- Solarized: https://github.com/altercation/solarized — official base03/base3,
+  base0/base00 and blue palette values. Copyright Ethan Schoonover,
+  MIT notice included in licenses/solarized-license.txt.
+
+Theme names identify their source palettes; this application is unaffiliated
+with their authors. Fonts, layout and scripture content are controlled by the app.
+
+## Book picker group colors
+
+The book picker draws three groups of books in a yellow-gold, an orange and a
+green (`themes::book_group_colors`). Where a theme's published palette has these
+colors they are used, then shifted toward white or black only as needed to reach
+4.5:1 on the popup, a hovered cell and the selected cell. Values read from the
+sources above on November 18, 2026:
+
+- Ayu Dark `#FFB454`, `#FF8F40`, `#AAD94C`; Ayu Mirage `#FFCD66`, `#FFA659`,
+  `#D5FF80`; Ayu Light `#EBA400`, (orange `#FA8532` not used), `#86B300`
+  (themes/*.yaml: `yellow`, `orange`, `green`).
+- Gruvbox dark `#FABD2F`, `#FE8019`, `#B8BB26` (bright); light `#B57614`,
+  `#AF3A03`, `#79740E` (faded).
+- One Dark `#E5C07B` (hue-6-2), (orange hue-6 `#D19A66` not used), `#98C379`
+  (hue-4); One Light green `#50A14F` (hue-4) only.
+- Monokai `#E6DB74`, `#FD971F`, `#A6E22E`; Monokai Dimmed `#D0B344`, `#D08442`,
+  `#9AA83A` (token foregrounds in the two VS Code theme files).
+- Solarized `#B58900`, `#CB4B16`, `#859900` (yellow, orange, green).
+
+The colors marked "not used" end up too near that theme's yellow to tell apart,
+so the application's own orange (`#FF9D5C` dark, `#B84A00` light) is used there;
+One Light also uses the application's yellow (`#8A6A00`). The application's own
+Dark, Light, Modern Light, Modern Dark and Modern Sepia themes use `#F0C75E`,
+`#FF9D5C`, `#8FD48A` (dark) and `#8A6A00`, `#B84A00`, `#2E7D32` (light). Rusty
+Dark uses Monokai's.
+
+## Modern Light, Modern Dark, and Modern Sepia
+
+Modern Light (`#F6F7F9` background, `#181B20` foreground, `#2457C5` accent),
+Modern Dark (`#16181D` background, `#ECEFF4` foreground, `#7AA2F7` accent), and
+Modern Sepia (`#F4ECD8` background, `#2C2418` foreground, `#8B4513` accent) are
+original application palettes added November 22, 2026 alongside Light and Dark.
+
+## Rusty Dark
+
+Rusty Dark is a local Monokai palette adaptation, retaining its background and
+foreground with a muted teal/aqua accent (`#78C9C3`) and neutral grey headers
+(`#505050`). Existing Monokai provenance and licenses still apply. All theme
+header text is adjusted to a minimum calculated contrast ratio of 4.5:1.
