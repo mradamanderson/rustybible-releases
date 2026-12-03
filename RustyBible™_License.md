@@ -71,7 +71,7 @@ You may not disassemble, decompile, or reverse engineer the program, except wher
 
 ## 6. Bible translations and other content
 
-RustyBible can show Bible translations, commentaries, and other resources that belong to other people. This license gives you no rights to that content. You must follow the copyright and license terms of every translation or resource you use. You may not use RustyBible to copy or share content you do not have the right to share. Imported modules (such as e-Sword files) must be ones you own or are allowed to use, and they are not distributed with RustyBible.
+RustyBible can show Bible translations, commentaries, and other resources that belong to other people. This license gives you no rights to that content. You must follow the copyright and license terms of every translation or resource you use. You may not use RustyBible to copy or share content you do not have the right to share. Bibles, commentaries, dictionaries and other resources you add to RustyBible must be ones you own or are allowed to use, and they are not distributed with RustyBible.
 
 ## 7. No warranty
 
