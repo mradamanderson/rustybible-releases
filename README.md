@@ -23,7 +23,7 @@ RustyBible is a free, feature-packed desktop Bible study app developed in Rust. 
 
 ## Downloads
 
-This is the official GitHub download page for RustyBible. The first installers will be posted here when they’re ready (expected DEC 2026/JAN 2027).
+This is the official GitHub download page for RustyBible.
 
 > [!WARNING]
 > **Windows 11: please download RustyBible with Chrome or Firefox, not Microsoft Edge.**
