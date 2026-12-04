@@ -25,6 +25,15 @@ RustyBible is a free, feature-packed desktop Bible study app developed in Rust. 
 
 This is the official GitHub download page for RustyBible. The first installers will be posted here when they’re ready (expected DEC 2026/JAN 2027).
 
+> [!WARNING]
+> **Windows 11: please download RustyBible with Chrome or Firefox, not Microsoft Edge.**
+>
+> When a tester downloaded the installer with Edge on Windows 11, Microsoft Defender refused to let them install it. With a different browser, RustyBible downloaded, installed and ran.
+>
+> **Why this happens:** the installer is not signed with a developer code signing certificate, which costs about $200 a year. RustyBible is free, so it does not have one yet, and Windows warns about programs it does not recognize.
+>
+> You will still see "Windows protected your PC" the first time. Choose **More info**, then **Run anyway**. Only do this for an installer you downloaded from this official page.
+
 [View the latest release](https://github.com/mradamanderson/rustybible-releases/releases/latest)
 
 Each release lists the operating systems it supports. Open **Assets** on the release page, choose the installer for your computer, and follow the installation instructions in the release notes.
