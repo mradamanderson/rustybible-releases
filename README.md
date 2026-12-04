@@ -38,6 +38,10 @@ This is the official GitHub download page for RustyBible. The first installers w
 
 Each release lists the operating systems it supports. Open **Assets** on the release page, choose the installer for your computer, and follow the installation instructions in the release notes.
 
+## Feedback
+
+Please feel free to email me at [rustybible@aanderson.com](mailto:rustybible@aanderson.com) with your thoughts about RustyBible. I love hearing what people think about it, good or bad, and suggestions are welcome.
+
 ## License
 
 RustyBible is free to use and share under the RustyBible™_License.md. You may share unmodified copies at no charge with the license and copyright notices included. Source code is available by request. Bible translations and other third-party resources have their own licenses.
