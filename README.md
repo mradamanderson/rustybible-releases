@@ -15,6 +15,14 @@ RustyBible is a free, feature-packed desktop Bible study app developed in Rust. 
 
 # A few Screenshots
 
+**New in 0.7.0: Compare view** — the chosen verse in several Bibles, one under the other.
+
+<img width="1893" height="1228" alt="Compare view: John 14:6 in three Bibles" src="screenshots/compare-light.png" />
+
+**New in 0.7.0: Parallel view** — the whole chapter, each Bible in its own column.
+
+<img width="1893" height="1228" alt="Parallel view: John 14 in three Bibles side by side" src="screenshots/parallel-light.png" />
+
 <img width="2560" height="1316" alt="Screenshot_2026-11-28_20-52-24" src="https://github.com/user-attachments/assets/e67c8bc4-3b73-404b-baf7-79fd79a00f8f" />
 
 <img width="2560" height="1316" alt="Screenshot_2026-11-28_20-52-41" src="https://github.com/user-attachments/assets/821d011c-1910-465c-8876-3eca54614ba8" />
