@@ -15,6 +15,8 @@ RustyBible is a free, feature-packed desktop Bible study app developed in Rust. 
 
 # A few Screenshots
 
+**New in 0.8.5: Resource center** — a redesigned window for finding, installing and managing Bibles, commentaries and dictionaries, with search, filters, a details pane and a review page before anything is installed.
+
 **New in 0.8.0: Tags** — tag any verse or note, give each tag a short description, and find everything with a tag in one place; searching a tag's description finds it too.
 
 **New in 0.7.0: Compare view** — the chosen verse in several Bibles, one under the other.
