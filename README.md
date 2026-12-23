@@ -15,6 +15,18 @@ RustyBible is a free, feature-packed desktop Bible study app developed in Rust. 
 
 # A few Screenshots
 
+**New in 0.10.0: Bible Assistant** — ask about the Bible in your own words, in English or Thai, and open every verse, commentary note and Greek or Hebrew word it finds. It works on your own computer. Also new: reading in paragraphs, and less than half the memory use.
+
+<img width="1893" height="1228" alt="Bible Assistant: the question 'who climbed a tree to see jesus' with its answer, and Luke 19 open beside it" src="screenshots/assistant-answer-light.png" />
+
+<img width="1893" height="1228" alt="Bible Assistant: Greek words for love, with 1 Corinthians 13 open beside them" src="screenshots/assistant-dictionary-light.png" />
+
+<img width="1893" height="1228" alt="Bible Assistant: a commentary result added to a note" src="screenshots/assistant-note-light.png" />
+
+<img width="1893" height="1228" alt="Reading in paragraphs: Matthew 5" src="screenshots/paragraphs-light.png" />
+
+<img width="1893" height="1228" alt="The size of the note and tag icons can be changed" src="screenshots/icon-size-light.png" />
+
 **New in 0.9.0: Audio Bible** — listen to the Bible read aloud; download the World English Bible Updated voice pack from inside RustyBible, plus spell check in notes.
 
 **New in 0.8.5: Resource center** — a redesigned window for finding, installing and managing Bibles, commentaries and dictionaries, with search, filters, a details pane and a review page before anything is installed.
