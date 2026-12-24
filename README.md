@@ -15,6 +15,12 @@ RustyBible is a free, feature-packed desktop Bible study app developed in Rust. 
 
 # A few Screenshots
 
+**New in 0.11.0: commentaries in Thai** — with the interface in Thai, one button translates an entry of an English commentary into Thai, beside the original. It works on your own computer after one download of 5.6 GB, and nothing you read is sent anywhere. The translations are made by an AI model and can contain mistakes; for study, please read the original. Thai Bible in the pictures: © Biblica, Inc., CC BY-SA 4.0.
+
+<img width="1728" height="1293" alt="Commentary translation: Adam Clarke on Hebrews 1:1 in Thai, beside the English" src="screenshots/commentary-thai-light.png" />
+
+<img width="1728" height="1249" alt="The one-time download of the translation model, with its progress" src="screenshots/commentary-thai-download-light.png" />
+
 **New in 0.10.0: Bible Assistant** — ask about the Bible in your own words, in English or Thai, and open every verse, commentary note and Greek or Hebrew word it finds. It works on your own computer. Also new: reading in paragraphs, and less than half the memory use.
 
 <img width="1893" height="1228" alt="Bible Assistant: the question 'who climbed a tree to see jesus' with its answer, and Luke 19 open beside it" src="screenshots/assistant-answer-light.png" />
