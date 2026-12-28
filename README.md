@@ -5,7 +5,7 @@ Official downloads for the RustyBible application.
 </p>
   
 <p align="center">
-<img width="256" height="256" alt="rustybible-256" src="https://github.com/user-attachments/assets/1ca46ea7-b3e1-4ff5-be9e-24610faa7a87" />
+<img width="256" height="256" alt="rustybible-256" src="screenshots/rustybible-icon.png" />
 </p>
 
 
@@ -14,6 +14,12 @@ Official downloads for the RustyBible application.
 RustyBible is a free, feature-packed desktop Bible study app developed in Rust. Read and compare Bible translations, create and save multiple types of notes (personal & Topical/Sermon) in Open-Source CommonMark Markdown files, highlighting, underlining, tags for verses and notes with descriptions you can search (tag Anxiety "Worry, anxious thoughts" and typing "worry" finds it), 50 suggested tags to start with, formatting buttons for notes, fast searching, look up passages in multiple Bible versions, commentaries, dictionaries, and lexicons. Your notes, highlights, and everything else are stored locally on your computer and can be imported and exported. Much more planned in the future.
 
 # A few Screenshots
+
+**New in 0.12.0: complete backup, and notes that save themselves** — save your notes, highlights, Bibles and settings in one file with a password, and restore it on another computer with Linux, Windows or macOS. Your notes save themselves while you write. Also new: Hebrew letters in the Hebrew dictionary, and color choices for the list of Bible books. Hebrew dictionary in the pictures: Open Scriptures Hebrew Bible Project, CC BY 4.0.
+
+<img width="1360" height="931" alt="The list of Bible books in color, with the Bible Assistant beside it" src="screenshots/bible-books-colors-light.png" />
+
+<img width="1893" height="1228" alt="Psalm 23 with Strong's numbers, and the Hebrew dictionary entry H3068 in Hebrew letters" src="screenshots/hebrew-dictionary-light.png" />
 
 **New in 0.11.0: commentaries in Thai** — with the interface in Thai, one button translates an entry of an English commentary into Thai, beside the original. It works on your own computer after one download of 5.6 GB, and nothing you read is sent anywhere. The translations are made by an AI model and can contain mistakes; for study, please read the original. Thai Bible in the pictures: © Biblica, Inc., CC BY-SA 4.0.
 
@@ -76,4 +82,4 @@ Please feel free to email me at [rustybible@aanderson.com](mailto:rustybible@aan
 
 ## License
 
-RustyBible is free to use and share under the RustyBible™_License.md. You may share unmodified copies at no charge with the license and copyright notices included. Source code is available by request. Bible translations and other third-party resources have their own licenses.
+RustyBible is free to use and share under the RustyBible™_License.md. You may share unmodified copies at no charge with the license and copyright notices included. Please ask me for written permission before you use its recordings or other materials commercially, or offer them in another Bible program, even a free one. Source code is available by request. Bible translations and other third-party resources have their own licenses.
